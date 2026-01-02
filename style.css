@@ -1,0 +1,100 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: url('https://i.ibb.co/wN8Vqn8c/45a1618666838d012d8445c4d2ed1b0e.jpg') center/cover no-repeat fixed;
+    overflow: hidden;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.overlay {
+    position: relative;
+    z-index: 2;
+    height: 100vh;
+    width: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.content {
+    max-width: 900px;
+    padding: 20px;
+}
+
+.year {
+    font-size: 80px;
+    color: #00f7ff;
+    text-shadow: 0 0 30px #00f7ff;
+}
+
+.bye {
+    display: block;
+    font-size: 20px;
+    color: #ffd700;
+    margin-bottom: 10px;
+}
+
+.team {
+    font-size: 16px;
+    margin-top: 15px;
+    color: #f0f;
+    letter-spacing: 2px;
+    text-shadow: 0 0 25px cyan;
+}
+
+.intro {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #ff0;
+    text-shadow: 0 0 15px rgba(0, 255, 255, 0.6);
+}
+
+.wish-box {
+    margin: 30px auto;
+    max-width: 800px;
+    max-height: 390px;
+    padding: 25px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    font-size: 16px;
+    line-height: 1.4;
+    color: #fff;
+    box-shadow: 0 0 40px rgba(0, 255, 255, 0.25);
+}
+
+#typedText {
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+.gift-btn {
+    margin-top: 20px;
+    padding: 15px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 40px;
+    background: linear-gradient(45deg, #ff0080, #00ffff);
+    color: #fff;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(255, 0, 128, 0.7);
+}
+
+.gift-btn:hover {
+    transform: scale(1.08);
+}
